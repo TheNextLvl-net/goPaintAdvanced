@@ -16,5 +16,12 @@
     "org.bstats": "net.thenextlvl.gopaint.metrics.bstats",
     "dev.faststats": "net.thenextlvl.gopaint.metrics.faststats"
   },
-  "filter": ["paper-plugin.yml"]
+  "filter": ["paper-plugin.yml"],
+  "scripts": {
+    "faststats-token": {
+      "run": "mkdir -p \"$JPM_GENERATED/META-INF/faststats\" && printf %s \"${FASTSTATS_TOKEN:-$(cat faststats.token 2>/dev/null)}\" | tr -d '[:space:]' > \"$JPM_GENERATED/META-INF/faststats/goPaintAdvanced.token\"",
+      "generates": "resources",
+      "inputs": ["faststats.token"]
+    }
+  }
 }
