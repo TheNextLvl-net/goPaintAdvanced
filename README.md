@@ -61,9 +61,9 @@ For more advanced users, goPaintAdvanced offers command access to control nearly
 
 ## Links
 
-* [Download](https://modrinth.com/project/a2wQ6jIv#download)
-* [Discord](https://thenextlvl.net/discord)
-* [Issues](https://github.com/TheNextLvl-net/goPaintAdvanced/issues)
+- [Download](https://modrinth.com/project/a2wQ6jIv#download)
+- [Discord](https://thenextlvl.net/discord)
+- [Issues](https://github.com/TheNextLvl-net/goPaintAdvanced/issues)
 
 # Building
 

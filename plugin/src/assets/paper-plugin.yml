@@ -1,0 +1,21 @@
+name: "goPaintAdvanced"
+main: "net.thenextlvl.gopaint.GoPaintPlugin"
+authors: ["Arcaniax", "TheMeinerLP", "NonSwag"]
+version: "${version}"
+api-version: "1.21.5"
+website: "${url}"
+folia-supported: true
+provides: ["goPaint"]
+dependencies:
+  server:
+    FastAsyncWorldEdit:
+      load: "BEFORE"
+      required: true
+      join-classpath: true
+permissions:
+  gopaint.use:
+    default: "op"
+  gopaint.admin:
+    default: "op"
+  gopaint.world.bypass:
+    default: "op"

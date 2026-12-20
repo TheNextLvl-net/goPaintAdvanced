@@ -55,8 +55,8 @@ as it immediately frees resources after execution.
 For ease of use we provide some math classes for you:
 
 - Curve
-    - BezierSpline
-    - BezierSplineSegment
+  - BezierSpline
+  - BezierSplineSegment
 - ConnectedBlocks
 - Height
 - Sphere
@@ -64,4 +64,3 @@ For ease of use we provide some math classes for you:
 
 > [!TIP]
 > You can always take a look at our default implementations of brushes if you need help
-
